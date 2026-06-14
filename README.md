@@ -92,33 +92,6 @@ The intended long-term role of each component is:
 
 ---
 
-## Repository contents
-
-A minimal repo can start with:
-
-```text
-.
-├── rh_proof_foundry.py
-├── README.md
-├── .gitignore
-└── LICENSE
-```
-
-Suggested `.gitignore`:
-
-```gitignore
-__pycache__/
-*.pyc
-.venv/
-venv/
-rh_foundry_runs/
-.lake/
-build/
-.DS_Store
-```
-
----
-
 ## Requirements
 
 ### Required
